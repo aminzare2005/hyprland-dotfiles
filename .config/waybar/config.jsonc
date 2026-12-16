@@ -33,7 +33,8 @@
   "custom/media": {
     "exec": "~/.config/hypr/scripts/media.py",
     "return-type": "json",
-    "escape": false
+    "escape": false,
+    "on-click": "playerctl play-pause"
   },
 
   "hyprland/workspaces": {
