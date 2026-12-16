@@ -1,0 +1,27 @@
+# Starship Prompt - Minimal Twilight Style
+
+format = """
+[✦ ](bold #b4befe)$hostname$directory$git_branch$git_status
+$character"""
+
+add_newline = false
+
+[hostname]
+ssh_only = false
+format = "[$hostname ](bold #a6adc8)"
+
+[directory]
+format = "[$path ](bold #cdd6f4)"
+truncation_length = 3
+home_symbol = "~"
+
+[git_branch]
+symbol = "󰘬 "
+format = "[$symbol$branch ](bold #fab387)"
+
+[git_status]
+format = "([$all_status$ahead_behind ](bold #f38ba8))"
+
+[character]
+success_symbol = "[❯](bold #a6e3a1) [\\)](bold #a6adc8)"
+error_symbol = "[❯](bold #f38ba8) [\\)](bold #f38ba8)"

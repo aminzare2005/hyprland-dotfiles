@@ -1,0 +1,64 @@
+* {
+    bg: rgba(30, 32, 48, 0.90);
+    bg-alt: rgba(41, 44, 60, 0.85);
+    fg: #cdd6f4;
+    fg-muted: #a6adc8;
+    accent: #b4befe;
+    peach: #fab387;
+    border-col: rgba(180, 190, 254, 0.25);
+
+    background-color: transparent;
+    text-color: @fg;
+}
+
+window {
+    width: 520px;
+    background-color: @bg;
+    border: 1px;
+    border-color: @border-col;
+    border-radius: 14px;
+    padding: 16px;
+}
+
+mainbox {
+    spacing: 12px;
+}
+
+inputbar {
+    background-color: @bg-alt;
+    border-radius: 10px;
+    padding: 10px 14px;
+    spacing: 10px;
+    children: [ prompt, entry ];
+}
+
+prompt {
+    text-color: @peach;
+}
+
+entry {
+    placeholder: "Search...";
+    placeholder-color: @fg-muted;
+}
+
+listview {
+    lines: 8;
+    columns: 1;
+    fixed-height: false;
+    spacing: 4px;
+}
+
+element {
+    padding: 8px 12px;
+    border-radius: 10px;
+    spacing: 10px;
+}
+
+element selected.normal {
+    background-color: rgba(180, 190, 254, 0.22);
+    text-color: @fg;
+}
+
+element-icon {
+    size: 24px;
+}
